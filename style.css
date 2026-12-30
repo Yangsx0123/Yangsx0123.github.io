@@ -1,10 +1,11 @@
+@import url("https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css");
 :root { --bg:#fdfcf9; --ink:#222; --muted:#6b6b66; --line:#e3e0d8; --accent:#1d4e89; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#171816; --ink:#e6e4de; --muted:#9a988f; --line:#33342f; --accent:#8ab8f0; }
 }
 * { box-sizing:border-box; }
 body { margin:0 auto; max-width:46rem; padding:0 1.25rem; background:var(--bg); color:var(--ink);
-  font:17px/1.6 Charter,"Bitstream Charter",Georgia,"Songti SC",serif; }
+  font:18px/1.6 "Computer Modern Serif",Georgia,"Songti SC",serif; }
 a { color:var(--accent); text-underline-offset:3px; }
 header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 2rem;
   padding:1.4rem 0; border-bottom:1px solid var(--line); }
